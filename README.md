@@ -1,4 +1,6 @@
-# Date :
+# Name: Vishnu Varshini M
+# reg no:212223060306
+# Date :24/7/2026
 ## Ex.-No-2-Interconnecting-Two-LANs-Using-a-Router-Basic-Router-Configuration
 
 
@@ -13,11 +15,11 @@ ________________________________________
 •	Straight-through cables<br>
 ________________________________________
 # Network Topology Diagram
- Description:<br>
-•	PC0 → Switch0 → Router (FastEthernet0/0)<br>
-•	PC1 → Switch1 → Router (FastEthernet0/1)<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+<img width="983" height="438" alt="Screenshot 2026-07-24 111222" src="https://github.com/user-attachments/assets/b89c7ce7-9cf8-4f4a-a84e-eaf9f8f4ac79" />
+<img width="1255" height="542" alt="Screenshot 2026-07-24 111125" src="https://github.com/user-attachments/assets/4e840841-1ef3-4920-9bc4-c52772b89c53" />
+<img width="1212" height="617" alt="Screenshot 2026-07-24 111233" src="https://github.com/user-attachments/assets/71ed458c-a9b0-4e37-adde-2e2bdb5c6e6f" />
 ________________________________________
+
 # IP Addressing Table
 Device	Interface	IP Address	Subnet Mask<br>
 PC0	NIC	192.168.1.10	255.255.255.0<br>
@@ -25,6 +27,7 @@ PC1	NIC	192.168.2.10	255.255.255.0<br>
 Router0	FastEthernet0/0	192.168.1.1	255.255.255.0<br>
 Router0	FastEthernet0/1	192.168.2.1	255.255.255.0<br>
 ________________________________________
+
 # Procedure
 1.	Open Cisco Packet Tracer and add 2 PCs, 2 Switches, and 1 Router.
 2.	Connect each PC to a switch, and each switch to the router using straight-through cables.
@@ -51,11 +54,13 @@ Router(config)# interface fastethernet0/1<br>
 Router(config-if)# ip address 192.168.2.1 255.255.255.0<br>
 Router(config-if)# no shutdown<br>
 ________________________________________
+
 # Output (Screenshots)
-•	Router CLI configuration<br>
-•	IP configurations on PCs<br>
-•	Successful ping between PC0 and PC1<br>
-________________________________________
+<img width="763" height="577" alt="Screenshot 2026-07-22 110041" src="https://github.com/user-attachments/assets/871d30ba-be0c-44dd-8ad6-f26f78b4d251" />
+<img width="756" height="892" alt="Screenshot 2026-07-24 110455" src="https://github.com/user-attachments/assets/733f2059-ac6b-425b-92e0-95ec15b7611b" />
+<img width="1908" height="1017" alt="Screenshot 2026-07-24 111021" src="https://github.com/user-attachments/assets/051e4543-24ca-475a-aa29-de94b71c058d" />
+_____________________________________
+
 # Result
 Successfully configured a router to connect two LANs. Communication between PC0 and PC1 across different networks was tested and verified.
 
